@@ -1,5 +1,21 @@
+# langchain langgraph and langsmith requirments
 langgraph
 langchain
+langchain_community
+
+
+# LLM Provider SDKs 
 langchain-google-genai
+langchain_openai
+
+# utilities
 dotenv
 tavily-python
+ipykernel 
+faiss
+chromadb
+
+# Optional api developement
+fastAPI[Standard]
+uvicorn 
+
